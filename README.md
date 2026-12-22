@@ -101,6 +101,8 @@ repadd Unclassified https://github.com/ada/hackathon-dapp
   ecosystem.
   - The ecosystem name comes from [ecosystems.txt](ecosystems.txt). Put
     names with spaces in quotes.
+  - Is yours missing from the list? Write `Unclassified` and name it in
+    your pull request. A maintainer can add it.
   - Not sure which ecosystem? Write `Unclassified`. The check suggests one
     from your code, and a maintainer picks it before merging.
 - Tags are optional, for example `#protocol`, `#sdk`, `#developer-tool`
@@ -110,10 +112,6 @@ repadd Unclassified https://github.com/ada/hackathon-dapp
   pull requests.
 - Use the repository's current URL. If it was renamed or moved, the check
   tells you the new one.
-
-This is the same format as Electric Capital's
-[open-dev-data](https://github.com/electric-capital/open-dev-data), so
-accepted repositories can be sent on to that dataset unchanged.
 
 ## What happens after you open the pull request
 
@@ -145,36 +143,25 @@ Adding a repository **does not add anyone to the numbers by itself**.
 - **People are never named.** The report publishes counts only: no
   developer is named, and only organisation repositories are ever named.
 
-Repositories Electric Capital doesn't track yet are read directly from
-GitHub, with two differences from Electric Capital's own counting:
+For a repository read from the registry:
 
-- **Default branch only.** Electric Capital counts commits on every
-  branch and tag. For a repository read from the registry, only commits
-  on the default branch count, so its figure can be lower.
-- **One GitHub account is one developer.** Electric Capital merges a
-  person's several accounts into one developer. Registry commits are
-  matched by GitHub account, so a developer who appears in both sources
-  under the same account is counted once.
-
-Hashed Emergent also sends accepted repositories to Electric Capital's
-open-dev-data once a quarter. Electric Capital reviews that pull request
-on its own schedule, which can take weeks, so we can't say when a
-repository will appear in their dataset.
+- **Default branch only.** Only commits on the default branch count.
+- **One GitHub account is one developer.** Commits are matched by GitHub
+  account, so someone who works on several repositories under the same
+  account is counted once.
 
 ## What is public about you
 
 The registry lists repositories, never people. But a personal
 repository's URL contains its owner's GitHub username, and that URL is
-public here and in Electric Capital's dataset once it is sent on. Submit a
-personal repository only if you are comfortable with that.
+public here. Submit a personal repository only if you are comfortable with
+that.
 
 ## Removing a repository
 
 Add a new migration file with `reprem <ecosystem> <url>`, or open an issue.
 Owners of personal repositories can remove them at any time, and it takes
-effect from the next release. If the repository was already sent to
-Electric Capital, the next quarterly pull request to them asks for its
-removal too; they decide when that happens.
+effect from the next release.
 
 ## Questions, appeals and conduct
 
@@ -191,7 +178,3 @@ removal too; they decide when that happens.
   `releases/`): [CC BY 4.0](LICENSE-CC-BY.md). Credit "Africa Dev Data by
   Hashed Emergent".
 - **Code** (`tools/`, `tests/`, `skills/`): [MIT](LICENSE-MIT.md).
-- **Ecosystem names**: from Electric Capital's open-dev-data, used under
-  CC BY 4.0.
-
-This repository is independent of Electric Capital and not endorsed by it.
