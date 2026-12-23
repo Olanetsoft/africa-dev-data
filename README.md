@@ -102,7 +102,8 @@ repadd Unclassified https://github.com/ada/hackathon-dapp
   - The ecosystem name comes from [ecosystems.txt](ecosystems.txt). Put
     names with spaces in quotes.
   - Is yours missing from the list? Write `Unclassified` and name it in
-    your pull request. A maintainer can add it.
+    your pull request. A maintainer files it under the closest name in
+    the list, usually the chain it runs on.
   - Not sure which ecosystem? Write `Unclassified`. The check suggests one
     from your code, and a maintainer picks it before merging.
 - Tags are optional, for example `#protocol`, `#sdk`, `#developer-tool`
@@ -143,12 +144,22 @@ Adding a repository **does not add anyone to the numbers by itself**.
 - **People are never named.** The report publishes counts only: no
   developer is named, and only organisation repositories are ever named.
 
-For a repository read from the registry:
+The report's other figures come from Electric Capital's open-dev-data.
+A repository that is only in the registry is read directly from GitHub,
+with two differences from Electric Capital's own counting:
 
-- **Default branch only.** Only commits on the default branch count.
-- **One GitHub account is one developer.** Commits are matched by GitHub
-  account, so someone who works on several repositories under the same
-  account is counted once.
+- **Default branch only.** Electric Capital counts commits on every
+  branch and tag. For a repository read from the registry, only commits
+  on the default branch count, so its figure can be lower.
+- **One GitHub account is one developer.** Electric Capital merges a
+  person's several accounts into one developer. Registry commits are
+  matched by GitHub account, so a developer who appears in both sources
+  under the same account is counted once.
+
+The registry doesn't send repositories to Electric Capital. To be listed
+in their dataset too, submit to
+[open-dev-data](https://github.com/electric-capital/open-dev-data)
+yourself.
 
 ## What is public about you
 
@@ -178,3 +189,7 @@ effect from the next release.
   `releases/`): [CC BY 4.0](LICENSE-CC-BY.md). Credit "Africa Dev Data by
   Hashed Emergent".
 - **Code** (`tools/`, `tests/`, `skills/`): [MIT](LICENSE-MIT.md).
+- **Ecosystem names**: from Electric Capital's open-dev-data, used under
+  CC BY 4.0.
+
+This repository is independent of Electric Capital and not endorsed by it.

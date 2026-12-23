@@ -267,6 +267,16 @@ class EcosystemListTest(unittest.TestCase):
         self.assertEqual(suggested - {None} - registry.ecosystems(), set())
 
 
+class EcosystemRefreshTest(unittest.TestCase):
+    def test_compare_reports_new_gone_and_names_still_in_use(self):
+        import refresh_ecosystems
+        added, removed, broken = refresh_ecosystems.compare(
+            {"Stellar", "Liquidium Finance", "Old Chain"}, {"Stellar", "Liquidium", "Robinhood Chain"}, {"Stellar", "Liquidium Finance"})
+        self.assertEqual(added, ["Liquidium", "Robinhood Chain"])
+        self.assertEqual(removed, ["Liquidium Finance", "Old Chain"])
+        self.assertEqual(broken, ["Liquidium Finance"])
+
+
 class WholeRegistryTest(unittest.TestCase):
     def test_repository_itself_is_valid(self):
         rep = validate.Report()

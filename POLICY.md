@@ -26,8 +26,10 @@ A repository is accepted when all of these hold:
    `Unclassified` line is merged: if a maintainer can't tell the
    ecosystem, the pull request waits with `needs-classification` until
    the contributor says. If the ecosystem is missing from
-   `ecosystems.txt`, a maintainer adds it there first, in a separate pull
-   request.
+   `ecosystems.txt`, a maintainer files the repository under the closest
+   name in the list, usually the chain it runs on. Names aren't added by
+   hand: the list follows Electric Capital's, which the Developer Report
+   matches on.
 
 There is no requirement about where the authors live. Whether a
 contributor counts for an African country is decided later, from their own
